@@ -1,7 +1,6 @@
 {
   "siteId": "amachat",
   "roomNumber": 19,
-  "redditSr": "amachat",
   "name": "amachat",
   "tagline": "Great women of religious history: amas, nuns, and mothers of wisdom.",
   "composePlaceholder": "Share a reading, lineage note, or question about her life…",
@@ -16,7 +15,7 @@
   "trustBlurb": "Spotlight on great women of religious history. Not an official sangha or diocese. Guest can browse. Preview.",
   "exploreExplainer": "Open a figure nest for readings and neighbor notes. This room does not speak for any order, temple, or church.",
   "stories": {
-    "enabled": true,
+    "enabled": false,
     "maxSeconds": 15,
     "maxBytes": 8000000
   },
@@ -218,5 +217,74 @@
     }
   },
   "v": 1,
-  "cacheBust": 1
+  "cacheBust": 1,
+  "redditCrosspost": false,
+  "accountsOpen": true,
+  "heroImages": {
+    "interval": 7000,
+    "backsplash": "#2c1810",
+    "scrim": "linear-gradient(180deg, rgba(44,24,16,.06) 0%, rgba(44,24,16,.04) 45%, rgba(44,24,16,.16) 75%, rgba(30,16,11,.34) 100%)",
+    "items": [
+      {
+        "id": "am01",
+        "src": "/assets/hero/am01-scivias-angels-1200.webp",
+        "srcSm": "/assets/hero/am01-scivias-angels-600.webp",
+        "fallback": "/assets/hero/am01-scivias-angels-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "A circular medieval illumination from Hildegard of Bingen's Scivias showing ranks of angels in gold, red and green.",
+        "credit": "Unknown author, 12th century",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:07angels-hildegard_von_bingen.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "am02",
+        "src": "/assets/hero/am02-hildegard-statue-roses-1200.webp",
+        "srcSm": "/assets/hero/am02-hildegard-statue-roses-600.webp",
+        "fallback": "/assets/hero/am02-hildegard-statue-roses-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "A statue of Hildegard of Bingen at Eibingen Abbey among blooming red roses.",
+        "credit": "Gerda Arendt",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eibingen_Abbey%2C_statue_of_Hildegard_of_Bingen_with_roses.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "am03",
+        "src": "/assets/hero/am03-lisieux-basilica-1200.webp",
+        "srcSm": "/assets/hero/am03-lisieux-basilica-600.webp",
+        "fallback": "/assets/hero/am03-lisieux-basilica-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 45%",
+        "alt": "The Basilica of Sainte Therese in Lisieux, France, with its white dome against the sky.",
+        "credit": "Giladtop",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilica_of_Sainte-Th%C3%A9r%C3%A8se%2C_Lisieux.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "am04",
+        "src": "/assets/hero/am04-pink-lotus-1200.webp",
+        "srcSm": "/assets/hero/am04-pink-lotus-600.webp",
+        "fallback": "/assets/hero/am04-pink-lotus-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "A pink lotus blossom in full bloom above green leaves.",
+        "credit": "Peripitus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelumno_nucifera_open_flower_-_botanic_garden_adelaide2.jpg",
+        "modified": "cropped"
+      }
+    ]
+  }
 }
