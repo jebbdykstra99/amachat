@@ -286,5 +286,10 @@
         "modified": "cropped"
       }
     ]
-  }
+  },
+  "features": {
+    "following": true,
+    "notifs": true
+  },
+  "minAge": 18
 }
